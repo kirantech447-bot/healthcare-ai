@@ -1,0 +1,15 @@
+<h2>Health History</h2>
+<table border="1">
+<tr>
+<th>Age</th><th>BP</th><th>Sugar</th><th>Heart</th><th>Result</th>
+</tr>
+{% for row in data %}
+<tr>
+<td>{{row[0]}}</td>
+<td>{{row[1]}}</td>
+<td>{{row[2]}}</td>
+<td>{{row[3]}}</td>
+<td>{{row[4]}}</td>
+</tr>
+{% endfor %}
+</table>
